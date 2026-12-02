@@ -1,16 +1,23 @@
-## Hi there 👋
+# Bonjour, je suis [Léah] 👋
 
-<!--
-**LeahCollado/LeahCollado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technicien systèmes et réseaux (TSSR), en alternance.
+Je cherche un poste de **technicien support N1-N2 / administration systèmes junior**. ou une alternance administrateur systeme
 
-Here are some ideas to get you started:
+## Ce que je fais
+- **Support & Systèmes** : Windows Server, Active Directory, GPO, Debian/Ubuntu, GLPI
+- **Réseaux & Sécurité** : pfSense, RouterOS, WireGuard, OpenVPN, UniFi, Proxmox
+- **Téléphonie IP** : FusionPBX/FreeSWITCH, Asterisk, DECT
+- **Cloud & Automatisation** : Microsoft 365,  PowerShell, Bash
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mes projets
+- [Nom du projet 1](lien) : [une phrase]
+- [Nom du projet 2](lien) : [une phrase]
+- [Nom du projet 3](lien) : [une phrase]
+
+## Formation
+- Titre professionnel TSSR, [organisme], [année]
+- Titre TAI, [organisme], [année]
+- SecNumacadémie, EBIOS RM, [certification cybersécurité]
+
+## Contact
+[Email] · [LinkedIn]
