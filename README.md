@@ -15,9 +15,7 @@ Je cherche un poste de **technicien support N1-N2 / administration systèmes jun
 - [Nom du projet 3](lien) : [une phrase]
 
 ## Formation
-- Titre professionnel TSSR, [organisme], [année]
-- Titre TAI, [organisme], [année]
-- SecNumacadémie, EBIOS RM, [certification cybersécurité]
+- Titre professionnel TSSR, en alternance chez altsysnet , [fin en mars 2027]
+- Titre TAI, en alternance chez altsysnet [Simplon], [année]
+- SecNumacadémie, EBIOS RM,
 
-## Contact
-[Email] · [LinkedIn]
