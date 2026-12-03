@@ -16,6 +16,6 @@ Je cherche un poste de **technicien support N1-N2 / administration systèmes jun
 
 ## Formation
 - Titre professionnel TSSR, en alternance chez altsysnet , [fin en mars 2027]
-- Titre TAI, en alternance chez altsysnet [Simplon], [année]
+- Titre TAI, en alternance chez altsysnet [Simplon], [septembre 2024]
 - SecNumacadémie, EBIOS RM,
 
